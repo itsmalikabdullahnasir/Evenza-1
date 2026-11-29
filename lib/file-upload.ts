@@ -1,8 +1,5 @@
 // This file handles file uploads for payment proofs and media
 
-// TODO: Install necessary packages:
-// npm install aws-sdk multer multer-s3
-
 import { S3Client, PutObjectCommand, DeleteObjectCommand } from "@aws-sdk/client-s3"
 import { v4 as uuidv4 } from "uuid"
 
